@@ -2,27 +2,29 @@
 
 # nickdidit
 
-I'm Nick. I build SaaS launch films in code, custom websites and web apps, and developer tools for multi-agent coding.
+I'm Nick. I run a white-label studio for agencies and founders — shipping photoreal commercials, 3D Blender pre-vis, custom websites and web apps, sound-first post-production, and local-first AI developer tools.
 
 ## What I build
 
-- **SaaS launch films in code.** Product motion built in Remotion and web code, cut for widescreen and vertical formats, and taken through final mix and master.
-- **Websites and web apps.** Custom sites, members-only portals with sign-in and gating, and interactive frontend builds.
-- **Agent tooling.** Claude Code plugins and skills for tracking prompt cache cost, handing off long threads, and running independent code review.
+- **Local-first developer tools.** Pure-Swift macOS utilities and multi-agent workflows built to run on-device with zero idle API cost — led by [jarvis](https://github.com/Nick-Did-It/jarvis), a menu-bar voice assistant for coding agents, DAWs, local tools, and opt-in Computer Use, alongside [nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit).
+- **Commercials, 3D pre-vis, and product motion.** Architectural 3D camera blocking in Blender 5.4, photoreal B2B and product commercials, coded telemetry and launch films, and broadcast audio mixes taken end-to-end.
+- **Custom websites and web apps.** Bespoke marketing sites, interactive portfolio and studio builds, members-only platforms with sign-in and gating, and operational automation.
 
-My workflow is AI-accelerated.
+Every workflow is AI-accelerated and finished by hand.
 
 ## Sound
 
-Producer, drummer, and mixing and mastering engineer since 2015 as SPLPH. Credits include Trapo, Ben Burden, Hxry, MotherNatureBarz, Demetruest, and Adult Swim.
+Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, and Demetruest.
 
-## Selected work
+## Selected repos & links
 
-- [port.nickdidit.net](https://port.nickdidit.net) holds my public video and web design portfolio.
-- Open-source Claude Code plugins and skills for prompt cache tracking, session handoffs, memory pressure, and cross-model review are publishing next.
+- **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis)** — Local-first macOS menu-bar voice assistant in pure Swift (zero third-party packages, on-device speech, Apple Silicon, MIT).
+- **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit)** — Plugins, agent skills, and session tooling for long coding runs and cross-model review.
+- **[nickdidit.net](https://nickdidit.net)** — White-label studio homebase for agencies and builders.
+- **[port.nickdidit.net](https://port.nickdidit.net)** — Public video, 3D, and web design portfolio.
 
 ## Work with me
 
-I am open to SaaS launch video projects, custom site builds, and conversations with builders working on code-driven video or multi-agent workflows.
+Open to white-label agency partnerships, commercial and 3D pre-vis production, custom web app builds, and conversations with builders working on local-first AI tools.
 
 Email [nick@nickdidit.net](mailto:nick@nickdidit.net).
