@@ -2,7 +2,7 @@
 
 # nickdidit
 
-I'm Nick. I run a white-label studio for agencies and founders — shipping photoreal commercials, 3D Blender pre-vis, custom websites and web apps, sound-first post-production, and local-first AI developer tools.
+I'm Nick. I run a white-label studio for agencies and founders. I build and ship photoreal commercials, 3D Blender pre-vis, custom websites and web apps, sound-first post-production, and local-first AI developer tools.
 
 ## What I build
 
@@ -14,7 +14,7 @@ Every workflow is AI-accelerated and finished by hand.
 
 ## Sound
 
-Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, and Demetruest.
+Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, Demetruest and more Chicago legends 🤧.
 
 ## Selected repos & links
 
@@ -25,6 +25,6 @@ Producer, drummer, and mixing and mastering engineer since 2015. Credits include
 
 ## Work with me
 
-Open to white-label agency partnerships, commercial and 3D pre-vis production, custom web app builds, and conversations with builders working on local-first AI tools.
+Open to white-label agency partnerships, commercial and 3D production, custom web app builds, and conversations with builders working on local-first AI tools.
 
 Email [nick@nickdidit.net](mailto:nick@nickdidit.net).
