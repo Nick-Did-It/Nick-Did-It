@@ -2,13 +2,13 @@
 
 # nickdidit
 
-Builder across web apps, games, 3D, and sound. Contributing to open-source tools, local-first software, and security fixes.
+I'm Nick. I build web apps, games, 3D and video work, local-first tools, and sound, and I contribute fixes and security reviews to open-source projects.
 
-## What I build
+## What I work on
 
-- **Local-first developer tools.** Pure-Swift macOS utilities and multi-agent workflows built to run on-device with zero idle API cost — led by [jarvis](https://github.com/Nick-Did-It/jarvis), a menu-bar voice assistant for coding agents, DAWs, local tools, and opt-in Computer Use, alongside [nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit).
-- **Commercials, 3D pre-vis, and product motion.** Architectural 3D camera blocking in Blender 5.4, photoreal B2B and product commercials, coded telemetry and launch films, and broadcast audio mixes taken end-to-end.
-- **Custom websites and web apps.** Bespoke marketing sites, interactive portfolio and studio builds, members-only platforms with sign-in and gating, and operational automation.
+- **Open source and security.** Bug fixes, code hardening, and security reviews for developer tools, alongside small MIT-licensed local utilities built to run on-device.
+- **Games, 3D, and video.** Web, Roblox, and Unreal Engine games, Blender pre-vis and camera blocking, product motion, and coded launch films.
+- **Web apps and tools.** Custom sites, interactive portfolios, members-only platforms with sign-in and gating, and local automation.
 
 Every workflow is AI-accelerated and finished by hand.
 
@@ -16,15 +16,13 @@ Every workflow is AI-accelerated and finished by hand.
 
 Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, Demetruest and more Chicago legends 🤧.
 
-## Selected repos & links
+## Repos and links
 
-- **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis)** — Local-first macOS menu-bar voice assistant in pure Swift (zero third-party packages, on-device speech, Apple Silicon, MIT).
-- **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit)** — Plugins, agent skills, and session tooling for long coding runs and cross-model review.
-- **[nickdidit.net](https://nickdidit.net)** — White-label studio homebase for agencies and builders.
-- **[port.nickdidit.net](https://port.nickdidit.net)** — Public video, 3D, and web design portfolio.
+- **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis):** Open-source macOS menu-bar voice assistant in Swift (on-device speech, Apple Silicon, MIT).
+- **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit):** Agent skills, plugins, and session tools for long coding runs and cross-model review.
+- **[nickdidit.net](https://nickdidit.net):** Studio homebase.
+- **[port.nickdidit.net](https://port.nickdidit.net):** Video, 3D, and web portfolio.
 
-## Work with me
-
-Open to white-label agency partnerships, commercial and 3D production, custom web app builds, and conversations with builders working on local-first AI tools.
+## Contact
 
 Email [nick@nickdidit.net](mailto:nick@nickdidit.net).
