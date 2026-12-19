@@ -2,7 +2,7 @@
 
 # nickdidit
 
-I'm Nick. I run a white-label studio for agencies and founders. I build and ship photoreal commercials, 3D Blender pre-vis, custom websites and web apps, sound-first post-production, and local-first AI developer tools.
+Builder across web apps, games, 3D, and sound. Contributing to open-source tools, local-first software, and security fixes.
 
 ## What I build
 
