@@ -20,6 +20,7 @@ Every workflow is AI-accelerated and finished by hand.
 
 - **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis):** Local-first macOS menu-bar voice assistant in pure Swift (zero third-party packages, on-device speech, Apple Silicon, MIT).
 - **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit):** Model-agnostic agent skills, plugins, and tooling for long coding runs and cross-model review.
+- **[Nick-Did-It/sound-shaped-mycelium](https://github.com/Nick-Did-It/sound-shaped-mycelium):** Open designs for sound-shaped mycelium materials and living mycelium sensors (untested).
 - **[port.nickdidit.net](https://port.nickdidit.net):** Video, 3D, interactive, and software portfolio.
 - **[nickdidit.net](https://nickdidit.net):** Studio homebase (direct and white-label for agencies and founders).
 
