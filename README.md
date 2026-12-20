@@ -2,27 +2,31 @@
 
 # nickdidit
 
-I'm Nick. I build web apps, games, 3D and video work, local-first tools, and sound, and I contribute fixes and security reviews to open-source projects.
-
-## What I work on
-
-- **Open source and security.** Bug fixes, code hardening, and security reviews for developer tools, alongside small MIT-licensed local utilities built to run on-device.
-- **Games, 3D, and video.** Web, Roblox, and Unreal Engine games, Blender pre-vis and camera blocking, product motion, and coded launch films.
-- **Web apps and tools.** Custom sites, interactive portfolios, members-only platforms with sign-in and gating, and local automation.
+I'm Nick. I build web apps, native macOS tools, interactive 3D and games, launch films, and original sound, and I contribute fixes and security reviews to open-source developer tools.
 
 Every workflow is AI-accelerated and finished by hand.
 
+## What I ship
+
+- **Open source and security:** Upstream bug fixes (`pingdotgg/t3code`), responsible security reviews, and MIT-licensed local utilities built to run on-device.
+- **Web apps and automation:** Custom sites, edge apps on Cloudflare Workers, members-only platforms with sign-in, Stripe checkout, and Python scrapers and scoring boards.
+- **Games, 3D, and film:** Three.js/WebGL interactive scenes and browser games, Unreal Engine 5 and Blender pre-vis, coded launch films in Remotion, and AI-accelerated product motion.
+
+## Stack
+
+`TypeScript` · `JavaScript` · `Python` · `Swift` · `Three.js / WebGL` · `Unreal Engine` · `Blender` · `Remotion` · `Cloudflare Workers` · `Netlify` · `Stripe` · `SQLite` · `Ableton Live` · `FL Studio`
+
+## Selected repos and links
+
+- **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis):** Local-first macOS menu-bar voice assistant in pure Swift (zero third-party packages, on-device speech, Apple Silicon, MIT).
+- **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit):** Model-agnostic agent skills, plugins, and tooling for long coding runs and cross-model review.
+- **[port.nickdidit.net](https://port.nickdidit.net):** Video, 3D, interactive, and software portfolio.
+- **[nickdidit.net](https://nickdidit.net):** Studio homebase (direct and white-label for agencies and founders).
+
 ## Sound
 
-Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, Demetruest and more Chicago legends 🤧.
-
-## Repos and links
-
-- **[Nick-Did-It/jarvis](https://github.com/Nick-Did-It/jarvis):** Open-source macOS menu-bar voice assistant in Swift (on-device speech, Apple Silicon, MIT).
-- **[Nick-Did-It/nickdidit-agent-kit](https://github.com/Nick-Did-It/nickdidit-agent-kit):** Agent skills, plugins, and session tools for long coding runs and cross-model review.
-- **[nickdidit.net](https://nickdidit.net):** Studio homebase.
-- **[port.nickdidit.net](https://port.nickdidit.net):** Video, 3D, and web portfolio.
+Assistant and recording engineer at Classick Studios (Chicago, 2017-2021). Producer, drummer, and mixing and mastering engineer since 2015. Credits include Adult Swim, The Lumineers, Tank and the Bangas, Lil Reese, Phoelix, Trapo, Ben Burden, Hxry, MotherNatureBarz, and Demetruest.
 
 ## Contact
 
-Email [nick@nickdidit.net](mailto:nick@nickdidit.net).
+[nick@nickdidit.net](mailto:nick@nickdidit.net)
