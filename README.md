@@ -2,7 +2,7 @@
 
 # nickdidit
 
-I'm Nick. I build web apps, native macOS tools, interactive 3D and games, launch films, and original sound, and I contribute fixes and security reviews to open-source developer tools.
+Hi, I'm Nick. I build web apps, native macOS tools, interactive 3D and games, launch films, and original sound, and I contribute fixes and security reviews to open-source developer tools.
 
 Every workflow is AI-accelerated and finished by hand.
 
