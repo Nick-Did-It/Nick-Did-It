@@ -8,7 +8,7 @@ Every workflow is AI-accelerated and finished by hand.
 
 ## What I ship
 
-- **Open source and security:** Upstream bug fixes, coordinated security reviews, isolated container patch verification, and MIT-licensed local utilities built to run on-device. I offer [Pre-Launch Security & Hardening Passes](https://nickdidit.net/#web) for AI-built web apps.
+- **Open source and security:** Upstream bug fixes, coordinated security reviews, isolated container patch verification, and MIT-licensed local utilities built to run on-device. I offer [Pre-Launch Security & Hardening Passes](https://nickdidit.net/#web) for AI-built web apps. Published security advisories: [AngleSharp](https://github.com/AngleSharp/AngleSharp/security/advisories/GHSA-582g-5fmf-jrqw), [gomarkdown](https://github.com/gomarkdown/markdown/security/advisories/GHSA-hj4h-m62g-vxx7).
 - **Web apps and automation:** Custom sites, edge apps on Cloudflare Workers, members-only platforms with sign-in, Stripe checkout, and Python scrapers and scoring boards.
 - **Games, 3D, and film:** Three.js/WebGL interactive scenes and browser games, Unreal Engine 5 and Blender pre-vis, coded launch films in Remotion, and AI-accelerated product motion.
 
